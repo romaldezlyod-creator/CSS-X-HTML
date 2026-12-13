@@ -1,0 +1,92 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pinboard - Save Your Content</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="save-page">
+    <header class="save-page-header">
+        <h1>📌 PINBOARD</h1>
+        <p>Your Personal Digital Bookmarking Platform</p>
+    </header>
+
+    <main>
+        <section class="save-content-section">
+            <div class="save-header">
+                <h2>Save Your Favorite Content</h2>
+                <p>
+                    Pinboard provides a convenient platform where you can
+                    save, organize, manage, and share your favorite websites,
+                    links, files, and images in one place.
+                </p>
+            </div>
+
+            <div class="save-container">
+                <div class="save-card">
+                    <div class="save-icon">📁</div>
+                    <h3>Save Your Files</h3>
+                    <p>Select important documents and files from your device.</p>
+                    <label for="fileUpload" class="save-button">Choose File</label>
+                    <input type="file" id="fileUpload" class="file-input">
+                    <p class="selected-name">Select a file from your device.</p>
+                </div>
+
+                <div class="save-card links-card">
+                    <div class="save-icon">🔗</div>
+                    <h3>Save Website Links</h3>
+                    <p>Keep your favorite websites and useful online resources organized in one place.</p>
+
+                    <div class="link-input-group">
+                        <label for="linkTitle">Website Name</label>
+                        <input type="text" id="linkTitle" placeholder="Example: YouTube">
+
+                        <label for="linkInput">Website URL</label>
+                        <input type="url" id="linkInput" placeholder="https://example.com">
+                    </div>
+
+                    <div class="saved-links-container">
+                        <h4>My Favorite Websites</h4>
+                        <div class="saved-links-list">
+                            <div class="saved-link-item">
+                                <div class="saved-link-icon">🌐</div>
+                                <div class="saved-link-info">
+                                    <h5>YouTube</h5>
+                                    <p>www.youtube.com</p>
+                                </div>
+                                <a href="https://www.youtube.com" target="_blank" rel="noopener noreferrer" class="open-link-btn">Visit</a>
+                            </div>
+
+                            <div class="saved-link-item">
+                                <div class="saved-link-icon">🌐</div>
+                                <div class="saved-link-info">
+                                    <h5>Google</h5>
+                                    <p>www.google.com</p>
+                                </div>
+                                <a href="https://www.google.com" target="_blank" rel="noopener noreferrer" class="open-link-btn">Visit</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="save-card">
+                    <div class="save-icon">🖼️</div>
+                    <h3>Save Images</h3>
+                    <p>Select your favorite pictures and images from your device.</p>
+                    <label for="imageUpload" class="save-button">Choose Image</label>
+                    <input type="file" id="imageUpload" accept="image/*" class="file-input">
+                    <div class="image-preview">
+                        <p>Choose an image to upload.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="save-page-footer">
+        <p>© 2026 Pinboard. All Rights Reserved.</p>
+    </footer>
+</body>
+</html>

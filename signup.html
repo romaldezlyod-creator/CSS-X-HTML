@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Pinboard</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="signup-page">
+    <main class="page-container">
+        <div class="page-box">
+            <div class="signup-header">
+                <h1>📌 PINBOARD</h1>
+                <h2>Create Your Account</h2>
+                <p class="subtitle">Join Pinboard and organize your favorite websites.</p>
+            </div>
+
+            <form class="signup-form">
+                <div class="form-group">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" name="password" placeholder="Create password" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirm-password">Confirm Password</label>
+                    <input type="password" id="confirm-password" name="confirm-password" placeholder="Confirm your password" required>
+                </div>
+
+                <div class="payment-section">
+                    <h3>Payment Information</h3>
+                    <p class="payment-description">Choose your preferred payment method.</p>
+
+                    <div class="form-group">
+                        <label for="payment">Payment Method</label>
+                        <select id="payment" name="payment" required>
+                            <option value="">Select Payment Method</option>
+                            <option value="GCash">GCash</option>
+                            <option value="Maya">Maya</option>
+                            <option value="BDO">BDO</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="amount">Payment Amount</label>
+                        <input type="number" id="amount" name="amount" placeholder="Enter payment amount" min="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reference">Payment Reference Number</label>
+                        <input type="text" id="reference" name="reference" placeholder="Enter reference number" required>
+                    </div>
+                </div>
+
+                <button type="submit" class="submit-btn">Create Account</button>
+            </form>
+
+            <a href="index.html" class="back-home">← Back to Home</a>
+        </div>
+    </main>
+</body>
+</html>
